@@ -1,0 +1,6 @@
+name = "Context7"
+description = "Context7's official remote MCP server — fetch up-to-date, version-specific documentation and code examples for libraries and frameworks."
+
+[transport]
+kind = "http"
+url = "https://mcp.context7.com/mcp"
